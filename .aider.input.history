@@ -1,0 +1,74 @@
+
+# 2025-11-21 18:11:49.343814
++Code the following app
++```
++Profit and Loss Snapshot — текст для розгортання
++
++Title: Profit and Loss Snapshot
++
++Description:
++Create a simple app where users can quickly view their profit or loss based on manual inputs. The app should work entirely offline, without external data or API calls. All values must be entered manually.
++
++Functionality:
++ • Display three input fields:
++ 1. “Buy Price”
++ 2. “Current Price”
++ 3. “Amount Held”
++ • When the user clicks a button labeled “Calculate”, compute:
++ • Total Cost = Buy Price × Amount Held
++ • Current Value = Current Price × Amount Held
++ • Profit/Loss = Current Value – Total Cost
++ • Profit/Loss % = (Profit/Loss / Total Cost) × 100
++ • Show the results in a clean results section with labels:
++ • “Total Cost:”
++ • “Current Value:”
++ • “P/L Amount:”
++ • “P/L Percentage:”
++ • If any input is missing or invalid, display a message:
++“Please enter valid numbers.”
++ • Add a small “Reset” button that clears all inputs and the results.
++
++UI Requirements:
++ • Use only simple UI elements: text fields, labels, buttons, and a results box.
++ • All calculations must run locally inside the app.
++ • Keep the layout minimal and easy to understand.
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 18:11:49.345252
++Code the following app
++```
++Profit and Loss Snapshot — текст для розгортання
++
++Title: Profit and Loss Snapshot
++
++Description:
++Create a simple app where users can quickly view their profit or loss based on manual inputs. The app should work entirely offline, without external data or API calls. All values must be entered manually.
++
++Functionality:
++ • Display three input fields:
++ 1. “Buy Price”
++ 2. “Current Price”
++ 3. “Amount Held”
++ • When the user clicks a button labeled “Calculate”, compute:
++ • Total Cost = Buy Price × Amount Held
++ • Current Value = Current Price × Amount Held
++ • Profit/Loss = Current Value – Total Cost
++ • Profit/Loss % = (Profit/Loss / Total Cost) × 100
++ • Show the results in a clean results section with labels:
++ • “Total Cost:”
++ • “Current Value:”
++ • “P/L Amount:”
++ • “P/L Percentage:”
++ • If any input is missing or invalid, display a message:
++“Please enter valid numbers.”
++ • Add a small “Reset” button that clears all inputs and the results.
++
++UI Requirements:
++ • Use only simple UI elements: text fields, labels, buttons, and a results box.
++ • All calculations must run locally inside the app.
++ • Keep the layout minimal and easy to understand.
++```
++
++Generate an app logo and update the app metadata title and description.
